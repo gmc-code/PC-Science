@@ -30,6 +30,8 @@ Mixtures
 ===================================================
 
 * A mixture contains substances that are combined but not chemically bonded.
+* The components in a mixture keep their individual properties and can be separated from one another.
+* The amount of each component in a mixture is often represented using percentages.
 * In a solution, the solute dissolves in the solvent.
 * A homogeneous mixture is evenly mixed throughout.
 * In a suspension, insoluble particles settle to the bottom.

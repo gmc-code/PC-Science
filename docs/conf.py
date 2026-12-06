@@ -82,7 +82,7 @@ extensions = [
     "sphinx_new_tab_link",
     'sphinx.ext.mathjax',
     "sphinx.ext.imgconverter",  # for pdf build of converted svgs
-     "speak_role",
+    "speak_role",
     "mcqgroup.mcqgroup",  # custom directive
     "clozegroup.clozegroup",  # custom directive
     "quizgroup",  # custom directive
@@ -109,7 +109,12 @@ extensions = [
     "flowchart.flowchart",  # custom directive
     "lever.lever",  # custom directive
     "circuit.circuit",  # custom directive
-]
+    "gifscene.gifscene",  # custom directive
+    "particles.particles",  # custom directive
+    "chemchange.chemchange",  # custom directive
+    "periodictable.periodictable",  # custom directive
+    "dichotomouskey.dichotomouskey",  # custom directive
+ ]
 
 
 

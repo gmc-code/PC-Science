@@ -2,7 +2,7 @@
 Y8 Elements and Compounds Summaries
 =====================================
 
-Summaries of each section of the Year 8 Elements and Compounds chapter (chapter 4), with vocab flash quizzes, flash cards and a flash quiz.
+Summaries of each section of the Year 8 Elements and Compounds chapter (chapter 4), with activities, vocab flash quizzes, flash cards and a flash quiz.
 
 .. toctree::
     :maxdepth: 1
@@ -11,6 +11,15 @@ Summaries of each section of the Year 8 Elements and Compounds chapter (chapter 
     4A.rst
     4B.rst
     4C.rst
+
+
+.. toctree::
+    :maxdepth: 1
+    :caption: Activities
+
+    4A_activities.rst
+    4B_activities.rst
+    4C_activities.rst
 
 
 .. toctree::

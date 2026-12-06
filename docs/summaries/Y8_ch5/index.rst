@@ -2,7 +2,7 @@
 Y8 Physical and Chemical Change Summaries
 ===========================================
 
-Summaries of each section of the Year 8 Physical and Chemical Change chapter (chapter 5), with vocab flash quizzes, flash cards and a flash quiz.
+Summaries of each section of the Year 8 Physical and Chemical Change chapter (chapter 5), with activities, vocab flash quizzes, flash cards and a flash quiz.
 
 .. toctree::
     :maxdepth: 1
@@ -12,6 +12,14 @@ Summaries of each section of the Year 8 Physical and Chemical Change chapter (ch
     5B.rst
     5C.rst
 
+
+.. toctree::
+    :maxdepth: 1
+    :caption: Activities
+
+    5A_activities.rst
+    5B_activities.rst
+    5C_activities.rst
 
 .. toctree::
     :maxdepth: 1
