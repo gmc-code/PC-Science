@@ -1,5 +1,5 @@
 ==================================================
-5C Types of Chemical Reactions: Vocab flash quiz
+5C Types of Chemical Reactionsflash quiz
 ==================================================
 
 Read the definition and name the science word before the answer appears.

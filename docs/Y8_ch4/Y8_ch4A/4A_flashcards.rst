@@ -4,6 +4,7 @@
 
 .. flashcards:: 4A Atoms and Elements
     :shuffle:
+    :theme: ocean
 
     Matter | Anything that has mass and takes up space
     Particle | Any small piece of matter

@@ -1,5 +1,5 @@
 ===================================
-6C Waste Energy: Vocab flash quiz
+6C Waste Energyflash quiz
 ===================================
 
 Read the definition and name the science word before the answer appears.

@@ -4,6 +4,7 @@
 
 .. flashcards:: 2C Inside cells
     :shuffle:
+    :theme: ocean
 
     Surface area to volume ratio | The surface area of a cell divided by its volume
     Diffusion | Movement of particles from a high concentration to a low concentration

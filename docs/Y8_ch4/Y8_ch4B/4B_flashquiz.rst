@@ -1,5 +1,5 @@
 =========================================
-4B The Periodic Table: Vocab flash quiz
+4B The Periodic Tableflash quiz
 =========================================
 
 Read the definition and name the science word before the answer appears.

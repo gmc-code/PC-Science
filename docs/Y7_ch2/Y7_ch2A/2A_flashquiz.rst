@@ -1,5 +1,5 @@
 ===================================================
-2A Introduction to classification: Vocab flash quiz
+2A Introduction to classificationflash quiz
 ===================================================
 
 Read the definition and name the science word before the answer appears.

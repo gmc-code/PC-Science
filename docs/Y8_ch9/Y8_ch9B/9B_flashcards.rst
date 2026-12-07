@@ -4,6 +4,7 @@
 
 .. flashcards:: 9B Series and parallel circuits
     :shuffle:
+    :theme: ocean
 
     Series circuit | A circuit with a single pathway through which all of the current flows
     Parallel circuit | A circuit that branches, forming multiple paths for current to flow

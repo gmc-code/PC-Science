@@ -4,6 +4,7 @@
 
 .. flashcards:: 1C.2 Data patterns
     :shuffle:
+    :theme: ocean
 
     Pattern | A relationship in data that shows how one variable changes with another
     Anomaly | A result that does not follow the overall pattern or expected trend

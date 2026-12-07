@@ -4,6 +4,7 @@
 
 .. flashcards:: 5B Chemical change
     :shuffle:
+    :theme: ocean
 
     Chemical change | A change where bonds between atoms are broken and formed to make a new substance
     Chemical reaction | A process in which atoms are rearranged to form one or more new substances

@@ -4,6 +4,7 @@
 
 .. flashcards:: 6D Everyday efficiency
     :shuffle:
+    :theme: ocean
 
     Efficiency | How much of the input energy is transferred into useful output energy
     Energy star rating | A label of 1 to 6 stars that compares the efficiency of similar appliances

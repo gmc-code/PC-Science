@@ -4,6 +4,7 @@
 
 .. flashcards:: 1D.2 Drawing conclusions
     :shuffle:
+    :theme: ocean
 
     Claim | A statement that answers a question or makes an argument
     Evidence | Data or research that supports or disproves a claim

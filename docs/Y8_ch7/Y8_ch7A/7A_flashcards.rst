@@ -4,6 +4,7 @@
 
 .. flashcards:: 7A Evidence for plate tectonics
     :shuffle:
+    :theme: ocean
 
     Plate tectonics | The theory that Earth's lithosphere is broken into large plates that move slowly
     Lithosphere | Earth's solid crust and upper mantle

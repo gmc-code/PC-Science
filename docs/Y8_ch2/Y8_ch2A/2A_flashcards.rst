@@ -4,6 +4,7 @@
 
 .. flashcards:: 2A Discovering cells
     :shuffle:
+    :theme: ocean
 
     Microscope | An instrument used to view small objects
     Magnification | Making something appear larger than its actual size

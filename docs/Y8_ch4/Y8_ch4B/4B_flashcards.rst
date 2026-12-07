@@ -4,6 +4,7 @@
 
 .. flashcards:: 4B The Periodic Table
     :shuffle:
+    :theme: ocean
 
     Periodic table | A table of the chemical elements arranged by atomic number and properties
     Atomic weight | The older name for the average mass of an element's atoms, used by Mendeleev to order the elements

@@ -1,5 +1,5 @@
 ==========================================================
-7C Earthquakes, Tsunamis and Volcanoes: Vocab flash quiz
+7C Earthquakes, Tsunamis and Volcanoesflash quiz
 ==========================================================
 
 Read the definition and name the science word before the answer appears.

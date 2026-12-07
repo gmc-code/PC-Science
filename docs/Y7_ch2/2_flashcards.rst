@@ -4,7 +4,7 @@ Y7 Ch 2 Classification Flash Cards
 
 .. flashcards:: Y7 Ch 2 Classificationn
    :shuffle:
-   :theme: forest
+   :theme: ocean
    :new-per-session: 12
    :sections: 2A, 2B, 2C, 2D
 

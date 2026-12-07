@@ -4,6 +4,7 @@
 
 .. flashcards:: 9C Applications of electric circuits
     :shuffle:
+    :theme: ocean
 
     Sensor | A device that detects changes in the environment and converts them into an electrical signal
     Controller | The part of a system that receives a sensor's signal and decides how to respond

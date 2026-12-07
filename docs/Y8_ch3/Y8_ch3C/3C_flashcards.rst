@@ -4,6 +4,7 @@
 
 .. flashcards:: 3C The circulatory system
     :shuffle:
+    :theme: ocean
 
     Nutrients | Substances a cell needs for survival
     Blood | The liquid that circulates the body, delivering oxygen and nutrients and removing wastes

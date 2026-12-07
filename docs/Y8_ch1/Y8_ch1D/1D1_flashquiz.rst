@@ -1,5 +1,5 @@
 ============================================
-1D.1 Evaluating a Method: Vocab flash quiz
+1D.1 Evaluating a Methodflash quiz
 ============================================
 
 Read the definition and name the science word before the answer appears.

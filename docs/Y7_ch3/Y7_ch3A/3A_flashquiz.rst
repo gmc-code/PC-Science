@@ -1,4 +1,4 @@
-3A Nature's pantry: Vocab flash quiz
+3A Nature's pantryflash quiz
 ====================================
 
 Read the definition and name the science word before the answer appears.

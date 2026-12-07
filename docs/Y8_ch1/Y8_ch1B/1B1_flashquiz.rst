@@ -1,5 +1,5 @@
 ==========================================
-1B.1 Ethics and Safety: Vocab flash quiz
+1B.1 Ethics and Safetyflash quiz
 ==========================================
 
 Read the definition and name the science word before the answer appears.

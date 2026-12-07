@@ -4,6 +4,7 @@
 
 .. flashcards:: 9A Properties of electric circuits
     :shuffle:
+    :theme: ocean
 
     Electric circuit | A closed loop that allows electricity to flow
     Electricity | The flow of charged particles, usually electrons

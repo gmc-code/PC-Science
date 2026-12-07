@@ -1,5 +1,5 @@
 =====================================
-8C The Rock Cycle: Vocab flash quiz
+8C The Rock Cycleflash quiz
 =====================================
 
 Read the definition and name the science word before the answer appears.

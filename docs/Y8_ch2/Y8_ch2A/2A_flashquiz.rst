@@ -1,5 +1,5 @@
 ========================================
-2A Discovering Cells: Vocab flash quiz
+2A Discovering Cellsflash quiz
 ========================================
 
 Read the definition and name the science word before the answer appears.

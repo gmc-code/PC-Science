@@ -1,5 +1,5 @@
 ======================================================
-9A Properties of Electric Circuits: Vocab flash quiz
+9A Properties of Electric Circuitsflash quiz
 ======================================================
 
 Read the definition and name the science word before the answer appears.

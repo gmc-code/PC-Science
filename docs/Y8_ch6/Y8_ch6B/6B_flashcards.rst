@@ -4,6 +4,7 @@
 
 .. flashcards:: 6B Energy transfers and transformations
     :shuffle:
+    :theme: ocean
 
     Conservation of energy | The law that energy cannot be created or destroyed, only transferred or transformed
     Energy transfer | When energy moves from one place or object to another and stays in the same form

@@ -4,6 +4,7 @@
 
 .. flashcards:: 3B The digestive system
     :shuffle:
+    :theme: ocean
 
     Heterotroph | An organism that consumes parts of other organisms as food
     Autotroph | An organism that produces its own food

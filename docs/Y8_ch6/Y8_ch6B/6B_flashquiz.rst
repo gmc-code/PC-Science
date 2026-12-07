@@ -1,5 +1,5 @@
 ===========================================================
-6B Energy Transfers and Transformations: Vocab flash quiz
+6B Energy Transfers and Transformationsflash quiz
 ===========================================================
 
 Read the definition and name the science word before the answer appears.

@@ -4,6 +4,7 @@
 
 .. flashcards:: 1A.1 Developing questions
     :shuffle:
+    :theme: ocean
 
     Observation | Information gathered using the senses or measuring equipment
     Scientific question | A question that can be tested by investigating whether changing one variable causes a change in another

@@ -1,5 +1,5 @@
 ========================================================
-9C Applications of Electric Circuits: Vocab flash quiz
+9C Applications of Electric Circuitsflash quiz
 ========================================================
 
 Read the definition and name the science word before the answer appears.

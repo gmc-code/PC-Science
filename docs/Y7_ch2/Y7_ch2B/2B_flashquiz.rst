@@ -1,4 +1,4 @@
-2B How biologists classify organisms: Vocab flash quiz
+2B How biologists classify organismsflash quiz
 ======================================================
 
 Read the definition and name the science word before the answer appears.

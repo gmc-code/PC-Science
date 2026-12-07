@@ -1,5 +1,5 @@
 ===================================
-2C Inside Cells: Vocab flash quiz
+2C Inside Cellsflash quiz
 ===================================
 
 Read the definition and name the science word before the answer appears.

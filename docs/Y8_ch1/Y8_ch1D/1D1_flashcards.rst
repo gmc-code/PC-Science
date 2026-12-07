@@ -4,6 +4,7 @@
 
 .. flashcards:: 1D.1 Evaluating a method
     :shuffle:
+    :theme: ocean
 
     Validity | How well an investigation tests what it was designed to test
     Evaluate | To reflect on and judge the quality of a method or data

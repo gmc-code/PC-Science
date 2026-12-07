@@ -4,6 +4,7 @@
 
 .. flashcards:: 7B Interactions at plate boundaries
     :shuffle:
+    :theme: ocean
 
     Plate boundary | The place where two tectonic plates meet
     Divergent boundary | A plate boundary where two plates move apart

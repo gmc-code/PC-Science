@@ -4,6 +4,7 @@
 
 .. flashcards:: 8B Identifying rocks
     :shuffle:
+    :theme: ocean
 
     Geologist | A scientist who studies Earth, including its rocks, minerals and processes
     Mineral | A naturally occurring ingredient that makes up rocks

@@ -4,6 +4,7 @@
 
 .. flashcards:: 1B.3 Recording and collecting data
     :shuffle:
+    :theme: ocean
 
     Accuracy | How close a measurement is to the true value
     Precision | How close repeated measurements are to each other

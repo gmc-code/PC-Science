@@ -1,5 +1,5 @@
 ============================================
-1B.2 Developing a Method: Vocab flash quiz
+1B.2 Developing a Methodflash quiz
 ============================================
 
 Read the definition and name the science word before the answer appears.

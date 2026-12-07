@@ -1,5 +1,5 @@
 ===================================================
-7A Evidence for Plate Tectonics: Vocab flash quiz
+7A Evidence for Plate Tectonicsflash quiz
 ===================================================
 
 Read the definition and name the science word before the answer appears.

@@ -1,5 +1,5 @@
 =============================================
-3C The Circulatory System: Vocab flash quiz
+3C The Circulatory Systemflash quiz
 =============================================
 
 Read the definition and name the science word before the answer appears.

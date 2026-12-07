@@ -4,6 +4,7 @@
 
 .. flashcards:: 3A Cells to systems
     :shuffle:
+    :theme: ocean
 
     Unicellular organism | A living thing made up of one cell
     Multicellular organism | A living thing made up of many eukaryotic cells

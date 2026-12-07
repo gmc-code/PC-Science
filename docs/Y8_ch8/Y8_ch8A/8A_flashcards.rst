@@ -4,6 +4,7 @@
 
 .. flashcards:: 8A Types of rocks
     :shuffle:
+    :theme: ocean
 
     Lithosphere | The rigid outer layer of Earth, made up of the crust and the uppermost mantle
     Igneous rock | Rock formed by the cooling and solidifying of magma or lava

@@ -1,5 +1,5 @@
 ======================================
-6A Forms of Energy: Vocab flash quiz
+6A Forms of Energyflash quiz
 ======================================
 
 Read the definition and name the science word before the answer appears.

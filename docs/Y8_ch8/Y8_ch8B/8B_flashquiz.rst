@@ -1,5 +1,5 @@
 ========================================
-8B Identifying Rocks: Vocab flash quiz
+8B Identifying Rocksflash quiz
 ========================================
 
 Read the definition and name the science word before the answer appears.

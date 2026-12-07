@@ -4,6 +4,7 @@
 
 .. flashcards:: 5A Physical change
     :shuffle:
+    :theme: ocean
 
     Matter | Anything that takes up volume and has mass
     Physical change | A change to a substance's physical properties without forming a new substance

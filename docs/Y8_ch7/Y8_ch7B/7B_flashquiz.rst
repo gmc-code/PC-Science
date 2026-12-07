@@ -1,5 +1,5 @@
 =======================================================
-7B Interactions at Plate Boundaries: Vocab flash quiz
+7B Interactions at Plate Boundariesflash quiz
 =======================================================
 
 Read the definition and name the science word before the answer appears.

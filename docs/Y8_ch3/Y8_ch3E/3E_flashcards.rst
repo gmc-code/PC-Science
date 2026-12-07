@@ -4,6 +4,7 @@
 
 .. flashcards:: 3E Plant tissues and organs
     :shuffle:
+    :theme: ocean
 
     Shoot system | The plant organs above ground, including the stem, leaves and reproductive organs
     Root system | The plant organs that are usually underground

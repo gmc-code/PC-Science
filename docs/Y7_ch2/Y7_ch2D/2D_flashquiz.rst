@@ -1,4 +1,4 @@
-2D Discovering the kingdoms: Vocab flash quiz
+2D Discovering the kingdomsflash quiz
 =============================================
 
 Read the definition and name the science word before the answer appears.

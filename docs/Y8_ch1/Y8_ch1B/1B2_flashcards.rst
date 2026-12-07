@@ -4,6 +4,7 @@
 
 .. flashcards:: 1B.2 Developing a method
     :shuffle:
+    :theme: ocean
 
     Method | Clear step-by-step instructions for an investigation, also called a procedure
     Controlled variable | A variable that is kept the same so it does not affect the results

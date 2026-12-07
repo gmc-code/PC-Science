@@ -1,5 +1,5 @@
 ========================================
-8D Rocks and Society: Vocab flash quiz
+8D Rocks and Societyflash quiz
 ========================================
 
 Read the definition and name the science word before the answer appears.

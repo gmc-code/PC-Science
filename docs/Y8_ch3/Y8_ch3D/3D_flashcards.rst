@@ -4,6 +4,7 @@
 
 .. flashcards:: 3D The respiratory system
     :shuffle:
+    :theme: ocean
 
     Cellular respiration | An energy-producing reaction in cells that uses oxygen and produces carbon dioxide
     Breathing | Bringing air into, and releasing air from, the body

@@ -1,5 +1,5 @@
 =====================================
-8A Types of Rocks: Vocab flash quiz
+8A Types of Rocksflash quiz
 =====================================
 
 Read the definition and name the science word before the answer appears.

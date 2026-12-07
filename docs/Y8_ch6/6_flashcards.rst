@@ -4,7 +4,7 @@ Y8 Ch 6 Energy Flash Cards
 
 .. flashcards:: Y8 Ch 6 Energy
    :shuffle:
-   :theme: forest
+   :theme: ocean
    :new-per-session: 12
    :sections: 6A, 6B, 6C, 6D
 

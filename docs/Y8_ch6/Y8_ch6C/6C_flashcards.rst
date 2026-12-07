@@ -4,6 +4,7 @@
 
 .. flashcards:: 6C Waste energy
     :shuffle:
+    :theme: ocean
 
     Energy by-products | Secondary forms of energy present in the output of an energy transfer or transformation
     Useful energy | Output energy or by-products that serve a purpose for us

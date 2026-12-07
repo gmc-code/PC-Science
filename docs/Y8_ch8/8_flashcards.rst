@@ -4,6 +4,7 @@ Y8 Ch 8 Rocks Flash Cards
 
 .. flashcards:: Y8 Ch 8 Rocks
    :shuffle:
+   :theme: ocean
    :theme: sunset
    :new-per-session: 12
    :sections: 8A, 8B, 8C, 8D

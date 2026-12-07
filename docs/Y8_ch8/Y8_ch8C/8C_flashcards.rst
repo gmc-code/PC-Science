@@ -4,6 +4,7 @@
 
 .. flashcards:: 8C The rock cycle
     :shuffle:
+    :theme: ocean
 
     Rock cycle | A cycle of processes that form and change igneous, sedimentary and metamorphic rocks
     Crystallisation | The process where molten rock or dissolved minerals cool and form crystals

@@ -5,7 +5,7 @@ Y7 Ch 3 Ecosystems Flash Cards
 
 .. flashcards:: Y7 Ch 3 Ecosystems
    :shuffle:
-   :theme: forest
+   :theme: ocean
    :new-per-session: 12
    :sections: 3A, 3B, 3C, 3D, 3E
 

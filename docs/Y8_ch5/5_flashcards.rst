@@ -4,6 +4,7 @@ Y8 Ch 5 Physical and Chemical Change Flash Cards
 
 .. flashcards:: Y8 Ch 5 Physical and Chemical Change
    :shuffle:
+   :theme: ocean
    :theme: sunset
    :new-per-session: 12
    :sections: 5A, 5B, 5C

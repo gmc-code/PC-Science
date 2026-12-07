@@ -4,6 +4,7 @@ Y8 Ch 3 Body Systems Flash Cards
 
 .. flashcards:: Y8 Ch 3 Body Systems
    :shuffle:
+   :theme: ocean
    :theme: sunset
    :new-per-session: 12
    :sections: 3A, 3B, 3C, 3D, 3E

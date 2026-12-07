@@ -4,6 +4,7 @@
 
 .. flashcards:: 5C Types of chemical reactions
     :shuffle:
+    :theme: ocean
 
     Chemical properties | Characteristics that can be observed during a chemical reaction
     Flammability | The ability of a substance to catch fire

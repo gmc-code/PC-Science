@@ -4,6 +4,7 @@
 
 .. flashcards:: 4C Compounds and Mixtures
     :shuffle:
+    :theme: ocean
 
     Compound | A substance made of two or more different elements chemically bonded together in fixed ratios
     Chemical formula | Symbols and numbers that show the type and number of atoms in a substance

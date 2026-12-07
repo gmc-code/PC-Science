@@ -4,6 +4,7 @@
 
 .. flashcards:: 1B.1 Ethics and safety
     :shuffle:
+    :theme: ocean
 
     Hazard | Anything that could cause harm, such as broken glass, chemicals or heat
     Risk | The chance that a hazard will actually cause harm

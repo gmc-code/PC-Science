@@ -4,6 +4,7 @@
 
 .. flashcards:: 6A Forms of energy
     :shuffle:
+    :theme: ocean
 
     Energy | The ability to move or cause a change in the shape of an object, or do work
     Potential energy | The stored energy an object has due to its position or state

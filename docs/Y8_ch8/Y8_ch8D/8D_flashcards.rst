@@ -4,6 +4,7 @@
 
 .. flashcards:: 8D Rocks and society
     :shuffle:
+    :theme: ocean
 
     Valuable resources | Substances that are useful to the economy, infrastructure and materials of today
     Ore | A naturally occurring rock that contains useful metals or minerals that can be extracted

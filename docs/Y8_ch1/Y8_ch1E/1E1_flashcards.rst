@@ -4,6 +4,7 @@
 
 .. flashcards:: 1E.1 Scientific reporting
     :shuffle:
+    :theme: ocean
 
     Scientific report | A document with a set structure that communicates an investigation
     Aim | A statement of the purpose of an investigation

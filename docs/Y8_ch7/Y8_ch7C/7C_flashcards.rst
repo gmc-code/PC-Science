@@ -4,6 +4,7 @@
 
 .. flashcards:: 7C Earthquakes, tsunamis and volcanoes
     :shuffle:
+    :theme: ocean
 
     Earthquake | Shaking of Earth's surface caused by a sudden release of energy along a fault
     Fault | A crack in Earth's lithosphere

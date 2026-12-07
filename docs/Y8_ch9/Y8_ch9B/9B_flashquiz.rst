@@ -1,5 +1,5 @@
 ===================================================
-9B Series and Parallel Circuits: Vocab flash quiz
+9B Series and Parallel Circuitsflash quiz
 ===================================================
 
 Read the definition and name the science word before the answer appears.

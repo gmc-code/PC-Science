@@ -4,6 +4,7 @@
 
 .. flashcards:: 2B Seeing cells
     :shuffle:
+    :theme: ocean
 
     Specimen | A sample selected for analysis
     Micrometre | One millionth of a metre (μm), also known as a micron

@@ -4,6 +4,7 @@
 
 .. flashcards:: 1A.2 Formulating hypotheses
     :shuffle:
+    :theme: ocean
 
     Prediction | What you think will happen in an investigation, based on knowledge or evidence rather than a guess
     Hypothesis | A testable statement that predicts how the independent variable will affect the dependent variable

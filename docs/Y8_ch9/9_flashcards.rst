@@ -4,7 +4,7 @@ Y8 Ch 9 Electric Circuits Flash Cards
 
 .. flashcards:: Y8 Ch 9 Electric Circuits
    :shuffle:
-   :theme: forest
+   :theme: ocean
    :new-per-session: 12
    :sections: 9A, 9B, 9C
 

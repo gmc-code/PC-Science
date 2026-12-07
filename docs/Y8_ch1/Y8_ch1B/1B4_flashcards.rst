@@ -4,6 +4,7 @@
 
 .. flashcards:: 1B.4 Units
     :shuffle:
+    :theme: ocean
 
     SI units | The International System of Units used by scientists in most countries
     Standard unit | An agreed unit of measurement that everyone uses so results can be compared

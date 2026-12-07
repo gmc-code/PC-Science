@@ -1,5 +1,5 @@
 ===============================================
-1A.2 Formulating Hypotheses: Vocab flash quiz
+1A.2 Formulating Hypothesesflash quiz
 ===============================================
 
 Read the definition and name the science word before the answer appears.

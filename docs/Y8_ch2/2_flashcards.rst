@@ -4,7 +4,7 @@ Y8 Ch 2 Cells Flash Cards
 
 .. flashcards:: Y8 Ch 2 Cells
    :shuffle:
-   :theme: forest
+   :theme: ocean
    :new-per-session: 12
    :sections: 2A, 2B, 2C
 
