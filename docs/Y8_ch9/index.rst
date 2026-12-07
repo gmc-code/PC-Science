@@ -11,8 +11,8 @@ Summaries of each section of the Year 8 Electric Circuits chapter (chapter 9), w
     :maxdepth: 1
 
     Y8_ch9A/9A.rst
-    Y8_ch9A/9A_glossary_flashquiz.rst
-    Y8_ch9A/9A_glossary.rst
+    Y8_ch9A/9A_flashquiz.rst
+    Y8_ch9A/9A_flashcards.rst
     Y8_ch9A/9A_matching.rst
     Y8_ch9A/9A_cloze.rst
     Y8_ch9A/9A_jumblewords.rst
@@ -25,8 +25,8 @@ Summaries of each section of the Year 8 Electric Circuits chapter (chapter 9), w
     :maxdepth: 1
 
     Y8_ch9B/9B.rst
-    Y8_ch9B/9B_glossary_flashquiz.rst
-    Y8_ch9B/9B_glossary.rst
+    Y8_ch9B/9B_flashquiz.rst
+    Y8_ch9B/9B_flashcards.rst
     Y8_ch9B/9B_matching.rst
     Y8_ch9B/9B_cloze.rst
     Y8_ch9B/9B_jumblewords.rst
@@ -39,8 +39,8 @@ Summaries of each section of the Year 8 Electric Circuits chapter (chapter 9), w
     :maxdepth: 1
 
     Y8_ch9C/9C.rst
-    Y8_ch9C/9C_glossary_flashquiz.rst
-    Y8_ch9C/9C_glossary.rst
+    Y8_ch9C/9C_flashquiz.rst
+    Y8_ch9C/9C_flashcards.rst
     Y8_ch9C/9C_matching.rst
     Y8_ch9C/9C_cloze.rst
     Y8_ch9C/9C_jumblewords.rst

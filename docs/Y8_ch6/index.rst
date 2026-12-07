@@ -11,8 +11,8 @@ Summaries of each section of the Year 8 Energy chapter (chapter 6), with vocab f
     :maxdepth: 1
 
     Y8_ch6A/6A.rst
-    Y8_ch6A/6A_glossary_flashquiz.rst
-    Y8_ch6A/6A_glossary.rst
+    Y8_ch6A/6A_flashquiz.rst
+    Y8_ch6A/6A_flashcards.rst
     Y8_ch6A/6A_matching.rst
     Y8_ch6A/6A_cloze.rst
     Y8_ch6A/6A_jumblewords.rst
@@ -25,8 +25,8 @@ Summaries of each section of the Year 8 Energy chapter (chapter 6), with vocab f
     :maxdepth: 1
 
     Y8_ch6B/6B.rst
-    Y8_ch6B/6B_glossary_flashquiz.rst
-    Y8_ch6B/6B_glossary.rst
+    Y8_ch6B/6B_flashquiz.rst
+    Y8_ch6B/6B_flashcards.rst
     Y8_ch6B/6B_matching.rst
     Y8_ch6B/6B_cloze.rst
     Y8_ch6B/6B_jumblewords.rst
@@ -39,8 +39,8 @@ Summaries of each section of the Year 8 Energy chapter (chapter 6), with vocab f
     :maxdepth: 1
 
     Y8_ch6C/6C.rst
-    Y8_ch6C/6C_glossary_flashquiz.rst
-    Y8_ch6C/6C_glossary.rst
+    Y8_ch6C/6C_flashquiz.rst
+    Y8_ch6C/6C_flashcards.rst
     Y8_ch6C/6C_matching.rst
     Y8_ch6C/6C_cloze.rst
     Y8_ch6C/6C_jumblewords.rst
@@ -53,8 +53,8 @@ Summaries of each section of the Year 8 Energy chapter (chapter 6), with vocab f
     :maxdepth: 1
 
     Y8_ch6D/6D.rst
-    Y8_ch6D/6D_glossary_flashquiz.rst
-    Y8_ch6D/6D_glossary.rst
+    Y8_ch6D/6D_flashquiz.rst
+    Y8_ch6D/6D_flashcards.rst
     Y8_ch6D/6D_matching.rst
     Y8_ch6D/6D_cloze.rst
     Y8_ch6D/6D_jumblewords.rst

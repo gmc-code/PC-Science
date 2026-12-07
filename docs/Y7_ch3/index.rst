@@ -11,7 +11,7 @@ Summaries of each section of the Year 7 Ecosystems chapter (chapter 3), with voc
     :maxdepth: 1
 
     Y7_ch3A/3A.rst
-    Y7_ch3A/3A_glossary_flashquiz.rst
+    Y7_ch3A/3A_flashquiz.rst
     Y7_ch3A/3A_keyterms.rst
     Y7_ch3A/3A_jumblewords.rst
     Y7_ch3A/3A_mcq.rst
@@ -24,7 +24,7 @@ Summaries of each section of the Year 7 Ecosystems chapter (chapter 3), with voc
     :maxdepth: 1
 
     Y7_ch3B/3B.rst
-    Y7_ch3B/3B_glossary_flashquiz.rst
+    Y7_ch3B/3B_flashquiz.rst
     Y7_ch3B/3B_keyterms.rst
     Y7_ch3B/3B_jumblewords.rst
     Y7_ch3B/3B_mcq.rst
@@ -37,7 +37,7 @@ Summaries of each section of the Year 7 Ecosystems chapter (chapter 3), with voc
     :maxdepth: 1
 
     Y7_ch3C/3C.rst
-    Y7_ch3C/3C_glossary_flashquiz.rst
+    Y7_ch3C/3C_flashquiz.rst
     Y7_ch3C/3C_keyterms.rst
     Y7_ch3C/3C_jumblewords.rst
     Y7_ch3C/3C_mcq.rst
@@ -50,7 +50,7 @@ Summaries of each section of the Year 7 Ecosystems chapter (chapter 3), with voc
     :maxdepth: 1
 
     Y7_ch3D/3D.rst
-    Y7_ch3D/3D_glossary_flashquiz.rst
+    Y7_ch3D/3D_flashquiz.rst
     Y7_ch3D/3D_keyterms.rst
     Y7_ch3D/3D_jumblewords.rst
     Y7_ch3D/3D_mcq.rst
@@ -63,7 +63,7 @@ Summaries of each section of the Year 7 Ecosystems chapter (chapter 3), with voc
     :maxdepth: 1
 
     Y7_ch3E/3E.rst
-    Y7_ch3E/3E_glossary_flashquiz.rst
+    Y7_ch3E/3E_flashquiz.rst
     Y7_ch3E/3E_keyterms.rst
     Y7_ch3E/3E_jumblewords.rst
     Y7_ch3E/3E_mcq.rst

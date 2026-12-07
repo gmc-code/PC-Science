@@ -12,8 +12,8 @@ Everything for each section of the Year 8 Elements and Compounds chapter (chapte
 
     Y8_ch4A/4A.rst
     Y8_ch4A/4A_activities.rst
-    Y8_ch4A/4A_glossary_flashquiz.rst
-    Y8_ch4A/4A_glossary.rst
+    Y8_ch4A/4A_flashquiz.rst
+    Y8_ch4A/4A_flashcards.rst
     Y8_ch4A/4A_matching.rst
     Y8_ch4A/4A_cloze.rst
     Y8_ch4A/4A_jumblewords.rst
@@ -27,8 +27,8 @@ Everything for each section of the Year 8 Elements and Compounds chapter (chapte
 
     Y8_ch4B/4B.rst
     Y8_ch4B/4B_activities.rst
-    Y8_ch4B/4B_glossary_flashquiz.rst
-    Y8_ch4B/4B_glossary.rst
+    Y8_ch4B/4B_flashquiz.rst
+    Y8_ch4B/4B_flashcards.rst
     Y8_ch4B/4B_matching.rst
     Y8_ch4B/4B_cloze.rst
     Y8_ch4B/4B_jumblewords.rst
@@ -42,8 +42,8 @@ Everything for each section of the Year 8 Elements and Compounds chapter (chapte
 
     Y8_ch4C/4C.rst
     Y8_ch4C/4C_activities.rst
-    Y8_ch4C/4C_glossary_flashquiz.rst
-    Y8_ch4C/4C_glossary.rst
+    Y8_ch4C/4C_flashquiz.rst
+    Y8_ch4C/4C_flashcards.rst
     Y8_ch4C/4C_matching.rst
     Y8_ch4C/4C_cloze.rst
     Y8_ch4C/4C_jumblewords.rst

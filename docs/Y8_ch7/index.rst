@@ -11,8 +11,8 @@ Summaries of each section of the Year 8 Tectonic Plates chapter (chapter 7), wit
     :maxdepth: 1
 
     Y8_ch7A/7A.rst
-    Y8_ch7A/7A_glossary_flashquiz.rst
-    Y8_ch7A/7A_glossary.rst
+    Y8_ch7A/7A_flashquiz.rst
+    Y8_ch7A/7A_flashcards.rst
     Y8_ch7A/7A_matching.rst
     Y8_ch7A/7A_cloze.rst
     Y8_ch7A/7A_jumblewords.rst
@@ -25,8 +25,8 @@ Summaries of each section of the Year 8 Tectonic Plates chapter (chapter 7), wit
     :maxdepth: 1
 
     Y8_ch7B/7B.rst
-    Y8_ch7B/7B_glossary_flashquiz.rst
-    Y8_ch7B/7B_glossary.rst
+    Y8_ch7B/7B_flashquiz.rst
+    Y8_ch7B/7B_flashcards.rst
     Y8_ch7B/7B_matching.rst
     Y8_ch7B/7B_cloze.rst
     Y8_ch7B/7B_jumblewords.rst
@@ -39,8 +39,8 @@ Summaries of each section of the Year 8 Tectonic Plates chapter (chapter 7), wit
     :maxdepth: 1
 
     Y8_ch7C/7C.rst
-    Y8_ch7C/7C_glossary_flashquiz.rst
-    Y8_ch7C/7C_glossary.rst
+    Y8_ch7C/7C_flashquiz.rst
+    Y8_ch7C/7C_flashcards.rst
     Y8_ch7C/7C_matching.rst
     Y8_ch7C/7C_cloze.rst
     Y8_ch7C/7C_jumblewords.rst

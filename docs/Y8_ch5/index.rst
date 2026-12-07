@@ -12,8 +12,8 @@ Summaries of each section of the Year 8 Physical and Chemical Change chapter (ch
 
     Y8_ch5A/5A.rst
     Y8_ch5A/5A_activities.rst
-    Y8_ch5A/5A_glossary_flashquiz.rst
-    Y8_ch5A/5A_glossary.rst
+    Y8_ch5A/5A_flashquiz.rst
+    Y8_ch5A/5A_flashcards.rst
     Y8_ch5A/5A_matching.rst
     Y8_ch5A/5A_cloze.rst
     Y8_ch5A/5A_jumblewords.rst
@@ -27,8 +27,8 @@ Summaries of each section of the Year 8 Physical and Chemical Change chapter (ch
 
     Y8_ch5B/5B.rst
     Y8_ch5B/5B_activities.rst
-    Y8_ch5B/5B_glossary_flashquiz.rst
-    Y8_ch5B/5B_glossary.rst
+    Y8_ch5B/5B_flashquiz.rst
+    Y8_ch5B/5B_flashcards.rst
     Y8_ch5B/5B_matching.rst
     Y8_ch5B/5B_cloze.rst
     Y8_ch5B/5B_jumblewords.rst
@@ -42,8 +42,8 @@ Summaries of each section of the Year 8 Physical and Chemical Change chapter (ch
 
     Y8_ch5C/5C.rst
     Y8_ch5C/5C_activities.rst
-    Y8_ch5C/5C_glossary_flashquiz.rst
-    Y8_ch5C/5C_glossary.rst
+    Y8_ch5C/5C_flashquiz.rst
+    Y8_ch5C/5C_flashcards.rst
     Y8_ch5C/5C_matching.rst
     Y8_ch5C/5C_cloze.rst
     Y8_ch5C/5C_jumblewords.rst

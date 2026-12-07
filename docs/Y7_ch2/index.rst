@@ -11,7 +11,7 @@ Summaries of each section of the Year 7 Classification chapter (chapter 2), with
     :maxdepth: 1
 
     Y7_ch2A/2A.rst
-    Y7_ch2A/2A_glossary_flashquiz.rst
+    Y7_ch2A/2A_flashquiz.rst
     Y7_ch2A/2A_keyterms.rst
     Y7_ch2A/2A_jumblewords.rst
     Y7_ch2A/2A_mcq.rst
@@ -24,7 +24,7 @@ Summaries of each section of the Year 7 Classification chapter (chapter 2), with
     :maxdepth: 1
 
     Y7_ch2B/2B.rst
-    Y7_ch2B/2B_glossary_flashquiz.rst
+    Y7_ch2B/2B_flashquiz.rst
     Y7_ch2B/2B_keyterms.rst
     Y7_ch2B/2B_jumblewords.rst
     Y7_ch2B/2B_mcq.rst
@@ -37,7 +37,7 @@ Summaries of each section of the Year 7 Classification chapter (chapter 2), with
     :maxdepth: 1
 
     Y7_ch2C/2C.rst
-    Y7_ch2C/2C_glossary_flashquiz.rst
+    Y7_ch2C/2C_flashquiz.rst
     Y7_ch2C/2C_keyterms.rst
     Y7_ch2C/2C_jumblewords.rst
     Y7_ch2C/2C_mcq.rst
@@ -50,7 +50,7 @@ Summaries of each section of the Year 7 Classification chapter (chapter 2), with
     :maxdepth: 1
 
     Y7_ch2D/2D.rst
-    Y7_ch2D/2D_glossary_flashquiz.rst
+    Y7_ch2D/2D_flashquiz.rst
     Y7_ch2D/2D_keyterms.rst
     Y7_ch2D/2D_jumblewords.rst
     Y7_ch2D/2D_mcq.rst

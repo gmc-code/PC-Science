@@ -11,8 +11,8 @@ Summaries of each section of the Year 8 Cells chapter (chapter 2), with vocab fl
     :maxdepth: 1
 
     Y8_ch2A/2A.rst
-    Y8_ch2A/2A_glossary_flashquiz.rst
-    Y8_ch2A/2A_glossary.rst
+    Y8_ch2A/2A_flashquiz.rst
+    Y8_ch2A/2A_flashcards.rst
     Y8_ch2A/2A_matching.rst
     Y8_ch2A/2A_cloze.rst
     Y8_ch2A/2A_jumblewords.rst
@@ -25,8 +25,8 @@ Summaries of each section of the Year 8 Cells chapter (chapter 2), with vocab fl
     :maxdepth: 1
 
     Y8_ch2B/2B.rst
-    Y8_ch2B/2B_glossary_flashquiz.rst
-    Y8_ch2B/2B_glossary.rst
+    Y8_ch2B/2B_flashquiz.rst
+    Y8_ch2B/2B_flashcards.rst
     Y8_ch2B/2B_matching.rst
     Y8_ch2B/2B_cloze.rst
     Y8_ch2B/2B_jumblewords.rst
@@ -39,8 +39,8 @@ Summaries of each section of the Year 8 Cells chapter (chapter 2), with vocab fl
     :maxdepth: 1
 
     Y8_ch2C/2C.rst
-    Y8_ch2C/2C_glossary_flashquiz.rst
-    Y8_ch2C/2C_glossary.rst
+    Y8_ch2C/2C_flashquiz.rst
+    Y8_ch2C/2C_flashcards.rst
     Y8_ch2C/2C_matching.rst
     Y8_ch2C/2C_cloze.rst
     Y8_ch2C/2C_jumblewords.rst

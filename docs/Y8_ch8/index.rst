@@ -11,8 +11,8 @@ Summaries of each section of the Year 8 Rocks chapter (chapter 8), with vocab fl
     :maxdepth: 1
 
     Y8_ch8A/8A.rst
-    Y8_ch8A/8A_glossary_flashquiz.rst
-    Y8_ch8A/8A_glossary.rst
+    Y8_ch8A/8A_flashquiz.rst
+    Y8_ch8A/8A_flashcards.rst
     Y8_ch8A/8A_matching.rst
     Y8_ch8A/8A_cloze.rst
     Y8_ch8A/8A_jumblewords.rst
@@ -25,8 +25,8 @@ Summaries of each section of the Year 8 Rocks chapter (chapter 8), with vocab fl
     :maxdepth: 1
 
     Y8_ch8B/8B.rst
-    Y8_ch8B/8B_glossary_flashquiz.rst
-    Y8_ch8B/8B_glossary.rst
+    Y8_ch8B/8B_flashquiz.rst
+    Y8_ch8B/8B_flashcards.rst
     Y8_ch8B/8B_matching.rst
     Y8_ch8B/8B_cloze.rst
     Y8_ch8B/8B_jumblewords.rst
@@ -39,8 +39,8 @@ Summaries of each section of the Year 8 Rocks chapter (chapter 8), with vocab fl
     :maxdepth: 1
 
     Y8_ch8C/8C.rst
-    Y8_ch8C/8C_glossary_flashquiz.rst
-    Y8_ch8C/8C_glossary.rst
+    Y8_ch8C/8C_flashquiz.rst
+    Y8_ch8C/8C_flashcards.rst
     Y8_ch8C/8C_matching.rst
     Y8_ch8C/8C_cloze.rst
     Y8_ch8C/8C_jumblewords.rst
@@ -53,8 +53,8 @@ Summaries of each section of the Year 8 Rocks chapter (chapter 8), with vocab fl
     :maxdepth: 1
 
     Y8_ch8D/8D.rst
-    Y8_ch8D/8D_glossary_flashquiz.rst
-    Y8_ch8D/8D_glossary.rst
+    Y8_ch8D/8D_flashquiz.rst
+    Y8_ch8D/8D_flashcards.rst
     Y8_ch8D/8D_matching.rst
     Y8_ch8D/8D_cloze.rst
     Y8_ch8D/8D_jumblewords.rst
